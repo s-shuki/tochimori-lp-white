@@ -1813,3 +1813,17 @@ html.motion [data-reveal].is-in {
 .scope-card {
   border-radius: 18px;
 }
+
+/* white fix: decorative numerals + contact word were nearly invisible */
+
+.ghost-number {
+  color: #dde3cf;
+}
+
+.ghost-outline {
+  -webkit-text-stroke-color: #a9bd97;
+}
+
+.contact-en {
+  color: rgba(47, 107, 69, 0.22);
+}
