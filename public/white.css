@@ -1837,3 +1837,88 @@ html.motion [data-reveal].is-in {
 .flow-icon svg {
   stroke-width: 3.4;
 }
+
+/* ---------- v15: pricing layout C (panel type) ---------- */
+
+.price-panel {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: clamp(30px, 6vw, 54px) clamp(18px, 4vw, 44px);
+  border: 1px solid var(--hairline);
+  outline: 1px solid var(--hairline);
+  outline-offset: 5px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 6vw, 54px) clamp(16px, 4vw, 40px);
+}
+
+.price-cell {
+  text-align: center;
+}
+
+.price-area {
+  font-size: clamp(14px, 3.6vw, 17px);
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+
+.price-value {
+  font-family: var(--serif-en);
+  font-size: clamp(30px, 7.4vw, 54px);
+  line-height: 1.1;
+  margin: 0;
+}
+
+.price-value strong {
+  font-weight: 500;
+}
+
+/* scope becomes a plain two-column block under the panel */
+
+.scope-screen {
+  padding-top: 0;
+}
+
+.scope-card {
+  border: none;
+  padding: 0;
+  margin-top: 0;
+}
+
+.scope-card .scope-title,
+.scope-card .scope-text {
+  text-align: center;
+}
+
+.scope-foot {
+  margin-top: clamp(26px, 5vw, 40px);
+  padding-top: clamp(24px, 5vw, 36px);
+}
+
+.scope-foot .pruning-note {
+  background: linear-gradient(160deg, #0e5a30, #08331b);
+  color: #fff !important;
+  text-align: center;
+  padding: 20px 18px;
+  margin: 0 0 14px;
+  font-size: clamp(15px, 4vw, 18px);
+}
+
+.scope-foot .pruning-note strong {
+  color: #fff;
+  font-size: 1.2em;
+}
+
+.scope-foot .scope-note {
+  text-align: center;
+  margin: 0;
+}
+
+.price-panel {
+  border-radius: 18px;
+}
+
+.scope-foot .pruning-note {
+  border-radius: 16px;
+}
