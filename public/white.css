@@ -1827,3 +1827,13 @@ html.motion [data-reveal].is-in {
 .contact-en {
   color: rgba(47, 107, 69, 0.22);
 }
+
+/* v14: flow icons bigger and bolder so they read at a glance */
+
+.flow-icon {
+  width: min(190px, 54vw);
+}
+
+.flow-icon svg {
+  stroke-width: 3.4;
+}
