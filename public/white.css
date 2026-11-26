@@ -1651,3 +1651,9 @@ body {
   color: var(--ink);
   border: 1.5px solid #c3cfba;
 }
+
+/* white fix: profile title was a dark-theme pale color */
+
+.profile-title {
+  color: var(--green);
+}
