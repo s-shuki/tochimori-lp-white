@@ -1922,3 +1922,104 @@ html.motion [data-reveal].is-in {
 .scope-foot .pruning-note {
   border-radius: 16px;
 }
+
+/* ---------- v16: mobile audit fixes (390px) ---------- */
+
+/* keep words whole: no mid-word splits or orphan glyphs */
+
+h1,
+h2,
+h3,
+.faq-toggle,
+.pruning-note,
+.scope-text,
+.hero-price,
+.hero-price-note,
+.area-note,
+.area-list-big span,
+.profile-message,
+.strength-body {
+  word-break: keep-all;
+  line-break: strict;
+}
+
+.header-phone {
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  /* header: all nav items fit, phone stays on one line */
+
+  .site-nav {
+    gap: 8px;
+    justify-content: space-between;
+    overflow-x: visible;
+  }
+
+  .site-nav a {
+    font-size: 12px;
+    letter-spacing: 0.04em;
+  }
+
+  .header-phone {
+    font-size: 13px;
+    padding: 7px 12px;
+  }
+
+  /* flow: text gets the width, icon moves below it */
+
+  .flow-item {
+    display: grid;
+    grid-template-columns: 58px 1fr;
+    gap: 4px 14px;
+  }
+
+  .flow-item .ghost-number {
+    font-size: 54px;
+  }
+
+  .flow-icon {
+    grid-column: 2;
+    width: 118px;
+    margin: 10px 0 0;
+  }
+
+  /* strengths: title clears the big numeral */
+
+  .strength-screen .ghost-number {
+    font-size: 92px;
+    top: -0.42em;
+    right: 6px;
+    opacity: 0.6;
+  }
+
+  .strength-title {
+    margin-top: 42px;
+  }
+
+  /* sticky bar: both labels on one line */
+
+  .sticky-button {
+    font-size: 13px;
+    white-space: nowrap;
+    padding: 13px 6px;
+    letter-spacing: 0.02em;
+  }
+
+  .sticky-line img {
+    width: 19px;
+    height: 19px;
+  }
+
+  /* area ward list: smaller so it wraps cleanly */
+
+  .area-list-big span {
+    font-size: 13px;
+  }
+}
+
+/* v16 white: contact heading contrast */
+
+.contact-en {
+  color: rgba(47, 107, 69, 0.52);
+}
